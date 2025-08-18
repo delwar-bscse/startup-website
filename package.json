@@ -5,8 +5,8 @@
   "scripts": {
     "dev1": "next dev --turbo -H 10.0.70.43 -p 3030",
     "dev2": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
